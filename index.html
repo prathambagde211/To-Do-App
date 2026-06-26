@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do App</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <div class="leftScreen">
+      <h1 class="heading">To Do App</h1>
+      <p class="notice2">(YOU CAN ONLY KEEP 12 TASKS ON SCREEN A TIME)</p>
+      <br><br>
+      <div id="taskList">
+      </div>
+      <div class="notice">Your tasks will appear here --></div>
+    </div>
+
+
+    <div class="rightScreen">
+
+      <div id="showStats">
+        <h3>All Tasks = <span id="allTasksStats"></span></h3>
+        <h3>Pending Tasks = <span id="pendingStats"></span></h3>
+        <h3>Completed Tasks = <span id="completedStats"></span></h3>
+        
+      </div>
+
+
+      <div class="progressContainer">
+
+        <h4 class="progressText">Task Progress:-</h4>
+        <div class="progressBackground"><div class="ProgressBar"></div></div>
+        <p class="progressPercentage">0%</p>
+
+      </div>
+
+      <div class="motivation">
+        <p class="motivationalMsg"></p>
+      </div>
+    </div>
+
+
+    <div class="bottomScreen">
+      <div>
+      <input type="text" id="textArea" placeholder="LETS DO IT.....">
+      
+      <button id="addButton">Add me</button>
+      </div>
+      <button id="reload">Clear All Tasks</button>
+    </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
